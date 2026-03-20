@@ -22,6 +22,7 @@ MCP_TOOLS = {
         "actions": [],
     },
     "notion": {
+        
         "name": "Notion",
         "icon": "📝",
         "description": "Create & manage pages",
