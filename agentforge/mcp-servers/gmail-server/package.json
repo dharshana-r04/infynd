@@ -1,0 +1,13 @@
+{
+  "name": "gmail-mcp-server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.10.0",
+    "googleapis": "^146.0.0"
+  }
+}
